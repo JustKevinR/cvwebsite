@@ -1,0 +1,178 @@
+:root {
+  --p-bg: #15101c;
+  --p-bg-2: #1f1430;
+  --p-magenta: #ff3eb5;
+  --p-blue: #5ec8ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: var(--p-bg);
+  color: var(--p-blue);
+  font-family: 'Space Grotesk', sans-serif;
+  background-image:
+    linear-gradient(rgba(94, 200, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 62, 181, 0.06) 1px, transparent 1px),
+    radial-gradient(2px 2px at 8% 12%, var(--p-magenta) 50%, transparent 50%),
+    radial-gradient(2px 2px at 85% 20%, var(--p-blue) 50%, transparent 50%),
+    radial-gradient(2px 2px at 25% 70%, var(--p-magenta) 50%, transparent 50%),
+    radial-gradient(2px 2px at 70% 85%, var(--p-blue) 50%, transparent 50%),
+    radial-gradient(2px 2px at 50% 45%, var(--p-magenta) 50%, transparent 50%);
+  background-size: 24px 24px, 24px 24px, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+  background-attachment: fixed;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 4px solid var(--p-magenta);
+  background: var(--p-bg-2);
+}
+
+.back-link {
+  color: var(--p-blue);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.4rem 0.75rem;
+  border: 2px solid var(--p-blue);
+}
+.back-link:hover { background: var(--p-blue); color: var(--p-bg); }
+
+.spacer { width: 70px; }
+
+.page-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(1rem, 4vw, 1.6rem);
+  color: var(--p-magenta);
+  text-shadow: 2px 2px 0 var(--p-blue);
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.avatar-frame {
+  flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  border: 4px solid var(--p-blue);
+  box-shadow: 0 0 0 4px var(--p-bg), 0 0 0 8px var(--p-magenta);
+  background: var(--p-bg-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-block {
+  width: 56px;
+  height: 56px;
+  image-rendering: pixelated;
+  background-image:
+    linear-gradient(var(--p-bg-2) 25%, transparent 25%, transparent 75%, var(--p-bg-2) 75%),
+    linear-gradient(90deg, var(--p-bg-2) 25%, transparent 25%, transparent 75%, var(--p-bg-2) 75%);
+  background-color: var(--p-magenta);
+  background-size: 14px 14px;
+}
+
+.intro-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 480px;
+  margin: 0;
+}
+
+.block {
+  margin-bottom: 3rem;
+  padding: 1.5rem;
+  border: 3px solid var(--p-blue);
+  box-shadow: 6px 6px 0 var(--p-magenta);
+  background: var(--p-bg-2);
+}
+
+.block-title {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1rem;
+  color: var(--p-magenta);
+  margin: 0 0 1rem;
+  letter-spacing: 1px;
+}
+
+.block-text {
+  margin: 0 0 1.25rem;
+  line-height: 1.6;
+}
+
+.ig-embed {
+  margin-bottom: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.tiktok-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.pixel-btn {
+  display: inline-block;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+  color: var(--p-bg);
+  background: var(--p-blue);
+  text-decoration: none;
+  padding: 0.9rem 1.25rem;
+  border: 3px solid var(--p-magenta);
+  box-shadow: 4px 4px 0 var(--p-magenta);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+.pixel-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--p-magenta);
+}
+
+.pixel-btn.wide {
+  width: 100%;
+  text-align: center;
+  box-sizing: border-box;
+  font-size: 0.85rem;
+}
+
+.page-footer {
+  text-align: center;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.pixel-tag {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.65rem;
+  color: var(--p-bg);
+  background: var(--p-magenta);
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--p-blue);
+  letter-spacing: 1px;
+}
